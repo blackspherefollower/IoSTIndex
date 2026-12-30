@@ -1021579,5 +1021579,703 @@
                 ]
             ]
         ]
+    },
+    {
+        "date": "1797527679",
+        "added": [
+            {
+                "Brand": "Lovense",
+                "Device": "Nora 2",
+                "Availability": "",
+                "Type": "",
+                "Has Clones": "",
+                "Buttplug-C#": "",
+                "Buttplug-JS": "",
+                "Buttplug-Rust": "",
+                "Buttplug-Beta": "",
+                "Buttplug-UUID": "",
+                "XToys": "",
+                "Apps": "",
+                "Price": "",
+                "Currency": "",
+                "Price Checked": "",
+                "Price Notes": "",
+                "path": "/devices/Lovense/Nora 2"
+            }
+        ],
+        "removed": [],
+        "updated": [
+            [
+                {
+                    "Brand": "Satisfyer",
+                    "Device": "Big Heat",
+                    "Availability": "Available",
+                    "Type": "Insertable Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "0",
+                    "Buttplug-JS": "0",
+                    "Buttplug-Rust": "Untested",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "1",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Satisfyer/Big Heat"
+                },
+                {
+                    "Brand": "Satisfyer",
+                    "Device": "Big Heat",
+                    "Availability": "Available",
+                    "Type": "Insertable Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "0",
+                    "Buttplug-JS": "0",
+                    "Buttplug-Rust": "Untested",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "67f6a3ba-d167-4d44-ac52-0991dbf1df16",
+                    "XToys": "1",
+                    "Apps": "",
+                    "Price": "74.95",
+                    "Currency": "GBP",
+                    "Price Checked": "2026-12-01",
+                    "Price Notes": "The product name matches exactly. The price was extracted from structured data and the currency is confirmed by the '£' symbol in the page content.",
+                    "path": "/devices/Satisfyer/Big Heat"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Buttplug-UUID"
+                        ],
+                        "lhs": "",
+                        "rhs": "67f6a3ba-d167-4d44-ac52-0991dbf1df16"
+                    },
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Price"
+                        ],
+                        "lhs": "",
+                        "rhs": "74.95"
+                    },
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Currency"
+                        ],
+                        "lhs": "",
+                        "rhs": "GBP"
+                    },
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Price Checked"
+                        ],
+                        "lhs": "",
+                        "rhs": "2026-12-01"
+                    },
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Price Notes"
+                        ],
+                        "lhs": "",
+                        "rhs": "The product name matches exactly. The price was extracted from structured data and the currency is confirmed by the '£' symbol in the page content."
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "",
+                    "Device": "",
+                    "Availability": "Available",
+                    "Type": "",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices//"
+                },
+                {
+                    "Brand": "",
+                    "Device": "",
+                    "Availability": "Available",
+                    "Type": "Socks",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices//"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Type"
+                        ],
+                        "lhs": "",
+                        "rhs": "Socks"
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "",
+                    "Device": "",
+                    "Availability": "Available",
+                    "Type": "",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices//"
+                },
+                {
+                    "Brand": "",
+                    "Device": "",
+                    "Availability": "Discontinued",
+                    "Type": "",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices//"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Availability"
+                        ],
+                        "lhs": "Available",
+                        "rhs": "Discontinued"
+                    }
+                ]
+            ]
+        ]
+    },
+    {
+        "date": "1798636667",
+        "added": [],
+        "removed": [],
+        "updated": [
+            [
+                {
+                    "Brand": "Satisfyer",
+                    "Device": "Big Heat",
+                    "Availability": "Available",
+                    "Type": "Insertable Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "0",
+                    "Buttplug-JS": "0",
+                    "Buttplug-Rust": "Untested",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "1",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Satisfyer/Big Heat"
+                },
+                {
+                    "Brand": "Satisfyer",
+                    "Device": "Big Heat",
+                    "Availability": "Available",
+                    "Type": "Insertable Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "0",
+                    "Buttplug-JS": "0",
+                    "Buttplug-Rust": "Untested",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "67f6a3ba-d167-4d44-ac52-0991dbf1df16",
+                    "XToys": "1",
+                    "Apps": "",
+                    "Price": "74.95",
+                    "Currency": "GBP",
+                    "Price Checked": "2026-12-01",
+                    "Price Notes": "The product name matches exactly. The price was extracted from structured data and the currency is confirmed by the '£' symbol in the page content.",
+                    "path": "/devices/Satisfyer/Big Heat"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Buttplug-UUID"
+                        ],
+                        "lhs": "",
+                        "rhs": "67f6a3ba-d167-4d44-ac52-0991dbf1df16"
+                    },
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Price"
+                        ],
+                        "lhs": "",
+                        "rhs": "74.95"
+                    },
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Currency"
+                        ],
+                        "lhs": "",
+                        "rhs": "GBP"
+                    },
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Price Checked"
+                        ],
+                        "lhs": "",
+                        "rhs": "2026-12-01"
+                    },
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Price Notes"
+                        ],
+                        "lhs": "",
+                        "rhs": "The product name matches exactly. The price was extracted from structured data and the currency is confirmed by the '£' symbol in the page content."
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Analise",
+                    "Availability": "Available",
+                    "Type": "Buttplug",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Analise"
+                },
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Analise",
+                    "Availability": "Discontinued",
+                    "Type": "Buttplug",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Analise"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Availability"
+                        ],
+                        "lhs": "Available",
+                        "rhs": "Discontinued"
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Debbie",
+                    "Availability": "Available",
+                    "Type": "Suction Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Debbie"
+                },
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Debbie",
+                    "Availability": "Discontinued",
+                    "Type": "Suction Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Debbie"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Availability"
+                        ],
+                        "lhs": "Available",
+                        "rhs": "Discontinued"
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Allison",
+                    "Availability": "Available",
+                    "Type": "Rabbit",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Allison"
+                },
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Allison",
+                    "Availability": "Discontinued",
+                    "Type": "Rabbit",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Allison"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Availability"
+                        ],
+                        "lhs": "Available",
+                        "rhs": "Discontinued"
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Gigi",
+                    "Availability": "Available",
+                    "Type": "Panty Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Gigi"
+                },
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Gigi",
+                    "Availability": "Discontinued",
+                    "Type": "Panty Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Gigi"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Availability"
+                        ],
+                        "lhs": "Available",
+                        "rhs": "Discontinued"
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Charlie",
+                    "Availability": "Available",
+                    "Type": "Clip Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Charlie"
+                },
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Charlie",
+                    "Availability": "Discontinued",
+                    "Type": "Clip Vibrator",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Charlie"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Availability"
+                        ],
+                        "lhs": "Available",
+                        "rhs": "Discontinued"
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Richard",
+                    "Availability": "Available",
+                    "Type": "Cock Ring",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Richard"
+                },
+                {
+                    "Brand": "Vibes Only",
+                    "Device": "Richard",
+                    "Availability": "Discontinued",
+                    "Type": "Cock Ring",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices/Vibes Only/Richard"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Availability"
+                        ],
+                        "lhs": "Available",
+                        "rhs": "Discontinued"
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "",
+                    "Device": "",
+                    "Availability": "Available",
+                    "Type": "",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices//"
+                },
+                {
+                    "Brand": "",
+                    "Device": "",
+                    "Availability": "Available",
+                    "Type": "Socks",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices//"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Type"
+                        ],
+                        "lhs": "",
+                        "rhs": "Socks"
+                    }
+                ]
+            ],
+            [
+                {
+                    "Brand": "",
+                    "Device": "",
+                    "Availability": "Available",
+                    "Type": "",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices//"
+                },
+                {
+                    "Brand": "",
+                    "Device": "",
+                    "Availability": "Discontinued",
+                    "Type": "",
+                    "Has Clones": "",
+                    "Buttplug-C#": "",
+                    "Buttplug-JS": "",
+                    "Buttplug-Rust": "",
+                    "Buttplug-Beta": "",
+                    "Buttplug-UUID": "",
+                    "XToys": "",
+                    "Apps": "",
+                    "Price": "",
+                    "Currency": "",
+                    "Price Checked": "",
+                    "Price Notes": "",
+                    "path": "/devices//"
+                },
+                [
+                    {
+                        "kind": "E",
+                        "path": [
+                            "Availability"
+                        ],
+                        "lhs": "Available",
+                        "rhs": "Discontinued"
+                    }
+                ]
+            ]
+        ]
     }
 ]
